@@ -61,6 +61,11 @@ jobs:
           nix build .#packages.aarch64-darwin.vulnix --out-link "$RUNNER_TEMP/vulnix"
 
       # A step timeout fails the build, but leaves time to save completed store paths.
+      - name: Grant Nix cache read permissions
+        if: ${{ always() && steps.nix-cache.outputs.hit-primary-key != 'true' }}
+        run: |
+          sudo find /nix/store -maxdepth 1 -type f -name '*.lock' -exec chmod a+r {} +
+
       - name: Save Nix store
         if: ${{ always() && steps.nix-cache.outputs.hit-primary-key != 'true' }}
         uses: nix-community/cache-nix-action/save@7df957e333c1e5da7721f60227dbba6d06080569 # v7
