@@ -12,6 +12,7 @@ vim.opt.autowrite = false
 vim.opt.clipboard = "unnamedplus"
 vim.opt.number = false
 vim.opt.relativenumber = false
+vim.opt.signcolumn = "yes"
 
 vim.opt.undofile = true
 vim.opt.swapfile = true
@@ -25,6 +26,7 @@ vim.opt.splitkeep = "cursor"
 vim.opt.cursorline = true
 
 vim.diagnostic.config({
+  virtual_text = true,
   virtual_lines = true,
   float = { source = "always" },
 })
