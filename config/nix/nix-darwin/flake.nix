@@ -61,6 +61,10 @@
       url = "github:nanaism/yomiyasu";
       flake = false;
     };
+    imozuru-skills = {
+      url = "github:MaryCache/imozuru/d33a9d8b261293b6051ec74f135f6b726d58b1be";
+      flake = false;
+    };
     pull-request-review-context = {
       url = "github:nurazon59/pull-request-review-context";
       flake = false;

@@ -41,6 +41,11 @@ in
         subdir = "skills";
         filter.nameRegex = "^yomiyasu$";
       };
+      imozuru = {
+        input = "imozuru-skills";
+        subdir = "skills";
+        filter.nameRegex = "^imozuru$";
+      };
       pull-request-review-context = {
         input = "pull-request-review-context";
         subdir = "skills";
@@ -58,6 +63,7 @@ in
       "caveman"
       "natural-japanese"
       "yomiyasu"
+      "imozuru"
       "pull-request-review-context"
     ];
 

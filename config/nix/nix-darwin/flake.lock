@@ -413,6 +413,23 @@
         "type": "sourcehut"
       }
     },
+    "imozuru-skills": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1795666502,
+        "narHash": "sha256-Bb6jSbA8EJ1UKbxdvlvFo9tnL+H6wE9XSmzjrinse70=",
+        "owner": "MaryCache",
+        "repo": "imozuru",
+        "rev": "d33a9d8b261293b6051ec74f135f6b726d58b1be",
+        "type": "github"
+      },
+      "original": {
+        "owner": "MaryCache",
+        "repo": "imozuru",
+        "rev": "d33a9d8b261293b6051ec74f135f6b726d58b1be",
+        "type": "github"
+      }
+    },
     "mattpocock-skills": {
       "flake": false,
       "locked": {
@@ -907,6 +924,7 @@
         "firefox-addons": "firefox-addons",
         "hermes-agent": "hermes-agent",
         "home-manager": "home-manager_2",
+        "imozuru-skills": "imozuru-skills",
         "mattpocock-skills": "mattpocock-skills",
         "mise": "mise",
         "natural-japanese-skills": "natural-japanese-skills",
