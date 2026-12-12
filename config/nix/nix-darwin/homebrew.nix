@@ -22,6 +22,7 @@ let
     "sf-symbols"
     "orbstack"
     "sol"
+    "zoom"
   ];
 
   workCasks = [
