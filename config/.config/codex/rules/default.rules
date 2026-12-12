@@ -5,6 +5,7 @@ prefix_rule(pattern=["python", "/Users/itsuki54/.codex/skills/.system/skill-inst
 prefix_rule(pattern=["mkdir", "-p", "/Users/itsuki54/src/github.com/nurazon59/dotfiles/root/.claude/skills"], decision="allow")
 
 # Tooling
+prefix_rule(pattern=["playwright-cli"], decision="allow")
 prefix_rule(pattern=["go", "vet", "./..."], decision="allow")
 prefix_rule(pattern=["mise", "install", "flutter@latest"], decision="allow")
 prefix_rule(pattern=["/bin/zsh", "-lc", "sudo chown -R $(whoami) /Users/itsuki54/.local/share/mise/installs/flutter/3.22.1-stable/bin/cache"], decision="allow")
