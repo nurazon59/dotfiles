@@ -46,6 +46,7 @@ in
   xdg.enable = true;
 
   home.sessionVariables = {
+    AQUA_GLOBAL_CONFIG = "${config.xdg.configHome}/aquaproj-aqua/aqua.yaml";
     TAPLO_CONFIG = "${config.xdg.configHome}/taplo/taplo.toml";
     npm_config_cache = "${config.xdg.cacheHome}/npm";
     pnpm_config_store_dir = "${config.xdg.dataHome}/pnpm/store";
@@ -67,6 +68,7 @@ in
   };
 
   home.sessionPath = lib.mkBefore [
+    "${config.xdg.dataHome}/aquaproj-aqua/bin"
     "${config.home.homeDirectory}/.local/share/mise/installs/tree-sitter/latest"
     config.xdg.binHome
     "/opt/homebrew/opt/curl/bin"
@@ -76,6 +78,7 @@ in
   home.file = {
     ".config/aerospace".source = symlink "${configDir}/aerospace";
     ".config/alacritty".source = symlink "${configDir}/alacritty";
+    ".config/aquaproj-aqua".source = symlink "${configDir}/aquaproj-aqua";
     ".config/any-script-mcp".source = symlink "${configDir}/any-script-mcp";
     ".config/espanso".source = symlink "${configDir}/espanso";
     ".config/emacs".source = symlink "${configDir}/emacs";
