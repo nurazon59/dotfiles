@@ -16,7 +16,6 @@ in
 {
   imports = [
     ./programs/agent-skills.nix
-    ./programs/firefox.nix
     ./programs/mise.nix
     ./programs/neovim.nix
     ./programs/nh.nix
