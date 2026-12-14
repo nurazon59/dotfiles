@@ -18,6 +18,7 @@ let
     "monitorcontrol"
     "notunes"
     "opendisplay"
+    "orion"
     "session-manager-plugin"
     "sf-symbols"
     "orbstack"
