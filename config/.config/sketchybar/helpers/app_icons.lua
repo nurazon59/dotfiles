@@ -138,6 +138,7 @@ return {
   ["Live"] = ":ableton:",
   ["Arc"] = ":arc:",
   ["Dia"] = ":dia:",
+  ["TablePlus"] = ":tableplus:",
   ["Chromium"] = ":google_chrome:",
   ["Google Chrome"] = ":google_chrome:",
   ["Google Chrome Canary"] = ":google_chrome:",
