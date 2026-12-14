@@ -67,6 +67,8 @@ local colors = {
 
 return {
 	term = "xterm-256color",
+	window_close_confirmation = "NeverPrompt",
+	default_prog = { "/bin/zsh", "-l" },
 	keys = keys,
 	colors = colors,
 	window_background_opacity = 0.95,
