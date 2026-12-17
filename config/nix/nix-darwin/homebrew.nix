@@ -4,6 +4,7 @@ let
     "1password"
     "aerospace"
     "arc"
+    "thebrowsercompany-dia"
     "azookey"
     "bettershot"
     "chatgpt"
@@ -21,7 +22,6 @@ let
     "orion"
     "session-manager-plugin"
     "sf-symbols"
-    "orbstack"
     "sol"
     "zoom"
   ];
