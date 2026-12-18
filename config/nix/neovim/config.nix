@@ -53,11 +53,33 @@ let
       hash = "sha256-BY5uo5Fo9bAg0cy1GZLMglcc4lVt22q15PKIRIJgqd8=";
     };
   };
+  replaceDeprecatedIfNil =
+    plugin: files:
+    plugin.overrideAttrs (old: {
+      postPatch = (old.postPatch or "") + ''
+        substituteInPlace ${lib.escapeShellArgs files} \
+          --replace-fail "vim.F.if_nil" "vim.nonnil"
+      '';
+    });
   pluginPaths = pkgs.vimPlugins // {
     "nvim-hardline" = hardline;
     "arto-vim" = arto;
     "lazy-nvim" = pkgs.vimPlugins.lazy-nvim;
     "gitlinker-nvim" = gitlinker;
+    "toggleterm-nvim" = replaceDeprecatedIfNil pkgs.vimPlugins.toggleterm-nvim [
+      "lua/toggleterm/config.lua"
+      "lua/toggleterm/terminal.lua"
+      "lua/toggleterm/ui.lua"
+    ];
+    "plenary-nvim" = replaceDeprecatedIfNil pkgs.vimPlugins.plenary-nvim [
+      "lua/plenary/log.lua"
+      "lua/plenary/benchmark/init.lua"
+      "lua/plenary/popup/init.lua"
+      "lua/plenary/window/border.lua"
+    ];
+    "nvim-web-devicons" = replaceDeprecatedIfNil pkgs.vimPlugins.nvim-web-devicons [
+      "lua/nvim-web-devicons.lua"
+    ];
     "sidekick-nvim" = pkgs.vimPlugins.sidekick-nvim.overrideAttrs {
       runtimeDeps = [ ];
     };
