@@ -139,19 +139,23 @@ return {
     config = function()
       local p = require("rose-pine.palette")
       require("scrollbar").setup({
-        handle = {
-          color = p.highlight_med,
+        providers = {
+          gitsigns = true,
+        },
+        scrollbar = {
+          thumb = {
+            highlight = { bg = p.highlight_med },
+          },
         },
         marks = {
-          Search = { color = p.gold },
-          Error = { color = p.love },
-          Warn = { color = p.gold },
-          Info = { color = p.foam },
-          Hint = { color = p.iris },
-          Misc = { color = p.iris },
+          Search = { highlight = { fg = p.gold } },
+          Error = { highlight = { fg = p.love } },
+          Warn = { highlight = { fg = p.gold } },
+          Info = { highlight = { fg = p.foam } },
+          Hint = { highlight = { fg = p.iris } },
+          Misc = { highlight = { fg = p.iris } },
         },
       })
-      require("scrollbar.handlers.gitsigns").setup()
     end,
   },
   {
