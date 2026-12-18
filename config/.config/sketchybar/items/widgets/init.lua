@@ -1,8 +1,5 @@
 require("items.widgets.battery")
 require("items.widgets.volume")
-require("items.widgets.wifi")
-require("items.widgets.cpu")
-require("items.widgets.memory")
 require("items.widgets.next_event")
 require("items.widgets.ime")
 require("items.widgets.windowserver")
