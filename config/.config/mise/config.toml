@@ -13,7 +13,7 @@
 "npm:@tobilu/qmd"                    = "2.8.3"
 "npm:oxlint"                         = "1.89.0"
 act                                  = "0.2.89"
-aqua                                 = "2.65.2"
+aqua                                 = "2.66.6"
 aws                                  = "2.38.5"
 bun                                  = "1.4.4"
 deno                                 = "2.9.8"
