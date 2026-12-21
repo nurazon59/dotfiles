@@ -37,7 +37,6 @@ return {
         "css",
         "diff",
         "dockerfile",
-        "deno",
         "fish",
         "fsharp",
         "git_rebase",
