@@ -18,6 +18,9 @@ require("lazy").setup({
     notify = false,
   },
   performance = {
+    cache = {
+      enabled = false,
+    },
     rtp = {
       disabled_plugins = {
         "gzip",

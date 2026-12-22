@@ -80,6 +80,9 @@ let
     "nvim-web-devicons" = replaceDeprecatedIfNil pkgs.vimPlugins.nvim-web-devicons [
       "lua/nvim-web-devicons.lua"
     ];
+    "telescope-ui-select-nvim" = replaceDeprecatedIfNil pkgs.vimPlugins.telescope-ui-select-nvim [
+      "lua/telescope/_extensions/ui-select.lua"
+    ];
     "sidekick-nvim" = pkgs.vimPlugins.sidekick-nvim.overrideAttrs {
       runtimeDeps = [ ];
     };
