@@ -19,6 +19,7 @@ if status --is-interactive
     abbr --add gl 'git log'
     abbr --add gcm 'git commit'
     abbr --add gu 'gitu'
+    abbr --add gm 'git merge'
     abbr --add lg 'lazygit'
     abbr --add review-me "gh search prs --review-requested=@me --state=open --json title,url,author,repository --template '{{range .}}{{tablerow .repository.nameWithOwner .author.login .title .url}}{{end}}'"
     abbr --add --position anywhere nvim-conf '~/src/github.com/nurazon59/dotfiles/config/.config/nvim'
