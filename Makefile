@@ -25,7 +25,7 @@ help:
 	@echo ""
 
 ghtkn-auth:
-	@ghtkn exec -- true || { ghtkn auth && ghtkn exec -- true; }
+	@ghtkn exec -- true || { ghtkn auth -p && ghtkn exec -- true; }
 
 rebuild: ghtkn-auth
 	@test -n "$(HOST)" || (echo "HOSTが未設定。./install.sh work を先に実行してください。" >&2; exit 1)
