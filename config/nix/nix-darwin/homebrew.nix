@@ -32,6 +32,7 @@ let
   ];
 
   personalCasks = [
+    "burp-suite"
     "discord"
     "whatsapp"
     "yksr-melt/Meltype/meltype"
