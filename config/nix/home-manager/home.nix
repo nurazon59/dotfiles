@@ -143,6 +143,7 @@ in
     pkgs.sketchybar-app-font
     pkgs.slack
     pkgs.tridactyl-native
+    pkgs.yubikey-manager
     inputs.nix-claude-code.packages.${pkgs.stdenv.hostPlatform.system}.latest
     inputs.codex-cli-nix.packages.${pkgs.stdenv.hostPlatform.system}.codex
   ];
