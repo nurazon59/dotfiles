@@ -137,6 +137,7 @@ in
     fishGeneratedCompletions
     pkgs.ghmux
     pkgs.nippo
+    pkgs.pam_u2f
     pkgs.pull-request-review-context
     pkgs.rport
     pkgs.nerd-fonts-0xproto-nurazon59
