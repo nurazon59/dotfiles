@@ -11,7 +11,9 @@ curl -fsSL https://raw.githubusercontent.com/nurazon59/dotfiles/main/install.sh 
 # or
 curl -fsSL https://raw.githubusercontent.com/nurazon59/dotfiles/main/install.sh | sh -s -- personal
 
+# Open a new shell after installation.
 cd ~/src/github.com/nurazon59/dotfiles
+make tools-install
 make rebuild           # after config changes
 ```
 
@@ -19,7 +21,7 @@ make rebuild           # after config changes
 
 System packages are managed by Nix, CLI tools and runtimes by `config/.config/aquaproj-aqua/aqua.yaml`, and npm-based CLI tools by `config/.config/node-tools/package.json` and its lockfile. Only the three explicitly listed CLI wrappers in `node-tools/bin` are on PATH.
 
-`make rebuild` sets up the CLI tools. To restore them separately, run `make tools-install`. Use project-local environments for Python and Rust.
+Run `make tools-install` to set up or restore the CLI tools. PATH is managed by Home Manager. Use project-local environments for Python and Rust.
 
 ## Neovim config
 

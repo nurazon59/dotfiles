@@ -74,8 +74,7 @@ else
   cd /private/etc/nix-darwin && sudo nix run nix-darwin/master#darwin-rebuild -- switch --flake ".#${HOST}"
 fi
 
-echo "Setting up CLI tools..."
-PATH="/run/current-system/sw/bin:$PATH" make -C "${DOTFILES_DIR}" tools-install
+echo "Open a new shell and run make tools-install in ${DOTFILES_DIR}."
 
 echo "Configure ghtkn with 'ghtkn init' before using make."
 
