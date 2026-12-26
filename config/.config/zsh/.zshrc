@@ -1,9 +1,7 @@
 # PATH設定
 export PATH="$HOME/.local/bin:$PATH"
-export PATH="$HOME/.local/share/mise/installs/tree-sitter/latest:$PATH"
 
 eval "$(sheldon source)"
-eval "$(mise activate zsh)"
 eval "$(direnv hook zsh)"
 
 # Starship configuration

@@ -1,6 +1,6 @@
 #!/bin/bash
 gh_user="koshiishi_sansan"
-gh_bin="${HOME}/.local/share/mise/shims/gh"
+gh_bin="gh"
 cache_file="${HOME}/.cache/starship_github_pr.cache"
 cache_ttl=120
 

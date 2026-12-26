@@ -41,8 +41,6 @@
     "bash": {
       "*": "ask",
       "git *": "allow",
-      "mise *": "allow",
-      "mise": "allow",
       "task *": "allow",
       "task": "allow",
       "go *": "allow",

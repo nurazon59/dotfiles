@@ -65,3 +65,6 @@ config/nix/nix-darwin/result
 /config/.config/nix/access-tokens.conf
 /config/.config/opencode/skills
 /config/.config/codex/skills
+
+# npm CLI tools
+/config/.config/node-tools/node_modules/

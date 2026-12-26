@@ -67,8 +67,8 @@
 
 ## ツール
 
-- **mise**: ランタイム管理、グローバルインストール禁止
-- **comma**: mise/nix管理外のCLIはnpx/pipx等を使わずcomma(`,`)で実行
+- **aqua**: CLI・ランタイム管理。Python は `uv`、Rust はプロジェクトの開発環境。npm系CLIは dotfiles の `node-tools` で管理し、個別のグローバルインストールは禁止
+- **comma**: aqua/Nix/node-tools管理外のCLIはnpx/pipx等を使わずcomma(`,`)で実行
 - **gh**: PR/issue操作優先
 - **Bash**: 直接実行する
 - **PR description**: リポジトリにPRテンプレート（`.github/pull_request_template.md`等）がある場合はそれに従う

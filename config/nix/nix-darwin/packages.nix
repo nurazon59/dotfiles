@@ -3,7 +3,6 @@
   neovim-nightly-overlay,
   arto,
   pi,
-  mise,
   user,
   ...
 }:
@@ -71,11 +70,6 @@ in
           gke-gcloud-auth-plugin
         ]
       ))
-      (mise.packages.${pkgs.stdenv.hostPlatform.system}.mise.overrideAttrs (oldAttrs: {
-        nativeCheckInputs =
-          (oldAttrs.nativeCheckInputs or [ ])
-          ++ pkgs.lib.optionals pkgs.stdenv.hostPlatform.isDarwin [ pkgs.darwin.ps ];
-      }))
     ])
     ++ [
       neovim-nightly

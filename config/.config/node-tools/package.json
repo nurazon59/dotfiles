@@ -1,0 +1,9 @@
+{
+  "name": "node-tools",
+  "private": true,
+  "dependencies": {
+    "@playwright/cli": "0.1.22",
+    "@tobilu/qmd": "2.8.3",
+    "ctx7": "0.8.2"
+  }
+}

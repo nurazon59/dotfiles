@@ -4,7 +4,7 @@ let
 
   # nixpkgsで入れたツールは installShellCompletion により
   # /share/fish/vendor_completions.d/<tool>.fish が自動配置される。
-  # ここで扱うのは「nix外（mise / brew / native install）で導入したCLI」のみ。
+  # ここで扱うのは「nix外（aqua / brew / native install）で導入したCLI」のみ。
   completions = {
     act = [
       "completion"
@@ -58,10 +58,6 @@ let
     ];
     pnpm = [
       "completion"
-      "fish"
-    ];
-    rustup = [
-      "completions"
       "fish"
     ];
     uv = [

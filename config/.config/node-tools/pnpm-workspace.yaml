@@ -1,0 +1,18 @@
+saveExact: true
+permissions:
+  '@playwright/cli':
+    skills: false
+  '@tobilu/qmd':
+    skills: false
+  node-llama-cpp:
+    build: true
+  tree-sitter-go:
+    build: true
+  tree-sitter-javascript:
+    build: true
+  tree-sitter-python:
+    build: true
+  tree-sitter-rust:
+    build: true
+  tree-sitter-typescript:
+    build: true

@@ -3,8 +3,6 @@
 
   inputs = {
     nixpkgs.url = "github:NixOS/nixpkgs/nixpkgs-unstable";
-    mise.url = "github:jdx/mise";
-    mise.inputs.nixpkgs.follows = "nixpkgs";
     nix-darwin.url = "github:nix-darwin/nix-darwin/master";
     nix-darwin.inputs.nixpkgs.follows = "nixpkgs";
     nix-index-database.url = "github:nix-community/nix-index-database";
@@ -78,7 +76,6 @@
       nix-index-database,
       home-manager,
       neovim-nightly-overlay,
-      mise,
       pi,
       firefox-addons,
       nix-your-shell,
@@ -98,7 +95,6 @@
               neovim-nightly-overlay
               arto
               pi
-              mise
               ;
           };
           modules = [
@@ -113,12 +109,6 @@
 
                 nix.settings.experimental-features = "nix-command flakes";
                 nix.settings.auto-optimise-store = true;
-                nix.settings.extra-substituters = [
-                  "https://mise-nix-cache.itk-koshiishi.net"
-                ];
-                nix.settings.extra-trusted-public-keys = [
-                  "mise-cache-1:oo46HcMAlPLK9Ew0aOzcpeuLOJot4K+Ko7wr13KqiFs="
-                ];
                 nix.nixPath = [ "nixpkgs=${inputs.nixpkgs}" ];
                 programs.fish.enable = true;
                 environment.interactiveShellInit = ''

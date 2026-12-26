@@ -16,7 +16,6 @@ in
 {
   imports = [
     ./programs/agent-skills.nix
-    ./programs/mise.nix
     ./programs/neovim.nix
     ./programs/nh.nix
     ./programs/nix-your-shell.nix
@@ -68,7 +67,7 @@ in
 
   home.sessionPath = lib.mkBefore [
     "${config.xdg.dataHome}/aquaproj-aqua/bin"
-    "${config.home.homeDirectory}/.local/share/mise/installs/tree-sitter/latest"
+    "${config.xdg.configHome}/node-tools/bin"
     config.xdg.binHome
     "/opt/homebrew/opt/curl/bin"
     "/opt/homebrew/bin"
@@ -91,7 +90,7 @@ in
     ".config/karabiner".source = symlink "${configDir}/karabiner";
     ".config/kitty".source = symlink "${configDir}/kitty";
     ".config/linearmouse".source = symlink "${configDir}/linearmouse";
-    ".config/mise".source = symlink "${configDir}/mise";
+    ".config/node-tools".source = symlink "${configDir}/node-tools";
     ".config/mprocs".source = symlink "${configDir}/mprocs";
     ".config/nix".source = symlink "${configDir}/nix";
     ".config/pi".source = symlink "${configDir}/pi";
