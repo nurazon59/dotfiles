@@ -52,14 +52,9 @@ in
       };
     };
 
+    skills.enableAll = [ "skills" ];
+
     skills.enable = [
-      "research"
-      "architecture-document"
-      "gh-address-comments"
-      "gh-fix-ci"
-      "issue-creator"
-      "merge-main"
-      "pr"
       "caveman"
       "natural-japanese"
       "yomiyasu"

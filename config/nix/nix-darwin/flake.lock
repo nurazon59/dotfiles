@@ -965,11 +965,11 @@
     "skills": {
       "flake": false,
       "locked": {
-        "lastModified": 1795405655,
-        "narHash": "sha256-aj5pv9yRthAbqu3pj5uqWwxHA4/niDn66jhRML8F2FE=",
+        "lastModified": 1797852061,
+        "narHash": "sha256-9YHzHFcfHzyl2dnaHcNR32qH/+OfO3r6zPMgdQyKPfc=",
         "owner": "nurazon59",
         "repo": "skills",
-        "rev": "05ac05544838a1940fb4dbc6cb267bfd0f70510e",
+        "rev": "c692ac409440bd12d32a70a698a407892c312d0e",
         "type": "github"
       },
       "original": {
